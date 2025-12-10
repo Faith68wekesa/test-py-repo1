@@ -1,0 +1,3 @@
+#      0123456789...
+str = 'Hello world!'
+print(str[8])
